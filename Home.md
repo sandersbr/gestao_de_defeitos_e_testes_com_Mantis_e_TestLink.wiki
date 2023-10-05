@@ -65,4 +65,15 @@ DOWNLOAD:
 INSTALAÇÃO:
 
     • XAMPP: 
-    • 
+      > A instalação é muuuito simples:
+        Inicie a instalação executando o xampp-windows-x64-5.6.40-1-VC11-installer.exe
+        Basicamente siga clicando em next, tomando atenção nos seguintes pontos
+        A instalação irá criar uma pasta no caminho C:\xampp
+        Serão instalados o APACHE, MYSQL e PHP no mímimo, mas voce pode deixar todas as opções marcadas que não haverá problema nenhum.
+        Quando forem exibidas imagens de coisas como Drupal Joomla e WordPress, desmarque o checkbox pois neste momento não queremos realizar a instalação disso, pois não é nosso propósito.
+        Aguarde o processo de desempacotamento e instalação 
+        E por fim pode deixar marcado o check box que contém o seguinte texto "start the Control Panel now" pois queremos que seja iniciado e aberto o painel de controle do XAMPP
+
+      > Com o painel de controle do XAMPP aberto
+        Clique no botão start do Apache, aguarde ficar verde
+        Clique no botão start do MySQL, aguarde ficar verde
