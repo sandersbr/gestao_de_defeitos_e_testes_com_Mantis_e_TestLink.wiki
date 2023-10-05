@@ -21,13 +21,15 @@ AMBIENTE:
 
     • SISTEMA OPERACIONAL: Windows 10;
     • XAMPP: xampp-windows-x64-5.6-40-1-VC11-installer.exe
-    • MANTIS: mantis-1.2.0rc2
+    • MANTIS BUG TRACKER: mantisbt-1.2.0rc2.zip
     • TESTLINK: testlink-1.9.0.zip
 
-DOWNLOAD
+DOWNLOAD:
 
     • WINDOWS
-      > 
+      > É provável que você já utilize o sistema operacional Windows mas caso seja de seu interesse fazer o download através do site oficial da microsoft.
+
+
     • XAMPP
       > Copie a url abaixo e cole em seu navegador de internet
         Será aberto o site do SourgeForce, aguarde alguns instantes e ocorrerá o download de forma automática em seu navegador
@@ -42,12 +44,20 @@ DOWNLOAD
         > SourceForge é um repositório de código fonte baseado em Web. Ele atua como um centro para desenvolvedores gerenciarem projetos livres e de código aberto colaborativamente. 
 
     • MANTIS
-      > 
+      > Copie a url abaixo e cole em seu navegador de internet
+        Será aberto o site do SourgeForce, aguarde alguns instantes e ocorrerá o download de forma automática em seu navegador
+        
+      > URL para download
+        > https://sourceforge.net/projects/mantisbt/files/mantis-development/1.2.0rc2/mantisbt-1.2.0rc2.zip/download
+        Nome do programa que deverá ocorrer o download
+        > mantisbt-1.2.0rc2.zip
+
+
     • TESTLINK
       > 
     • 
 
-INSTALAÇÃO
+INSTALAÇÃO:
 
     • XAMPP: 
     • 
