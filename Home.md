@@ -54,8 +54,13 @@ DOWNLOAD:
 
 
     • TESTLINK
-      > 
-    • 
+      > Copie a url abaixo e cole em seu navegador de internet
+        Será aberto o site do SourgeForce, aguarde alguns instantes e ocorrerá o download de forma automática em seu navegador
+        
+      > URL para download
+        https://sourceforge.net/projects/testlink/files/TestLink%201.9/TestLink%201.9.0/testlink-1.9.0.zip/download
+        Nome do programa que deverá ocorrer o download
+        > testlink-1.9.0.zip
 
 INSTALAÇÃO:
 
