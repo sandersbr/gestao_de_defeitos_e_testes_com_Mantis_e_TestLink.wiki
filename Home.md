@@ -77,3 +77,8 @@ INSTALAÇÃO:
       > Com o painel de controle do XAMPP aberto
         Clique no botão start do Apache, aguarde ficar verde
         Clique no botão start do MySQL, aguarde ficar verde
+
+      > Observação:
+        Com o serviço do Apache iniciado, você abrir o seu navegador de internet, e no campo ca URL digitar localhost e confirmar com Enter
+        Deverá ser exibida a página web "Welcome to XAMPP", confirmando que a instalação está correta e o serviço web operante.
+        
