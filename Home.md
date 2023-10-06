@@ -110,4 +110,4 @@ INSTALAÇÃO:
 
 
     • TESTLINK
-      > sugestão de vídeo https://youtu.be/RkwGCPZLn3I?list=PLOzQG53jjfc7o6kMjKXMyhnMEmXoyZBm-
+      > sugestão de vídeo (https://youtu.be/RkwGCPZLn3I?list=PLOzQG53jjfc7o6kMjKXMyhnMEmXoyZBm-)
