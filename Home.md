@@ -106,4 +106,8 @@ INSTALAÇÃO:
 
 
     • MANTIS
-      > sugestão de video (https://www.youtube.com/watch?v=usqMCk7GWiI)
+      > sugestão de vídeo (https://www.youtube.com/watch?v=usqMCk7GWiI)
+
+
+    • TESTLINK
+      > sugestão de vídeo https://youtu.be/RkwGCPZLn3I?list=PLOzQG53jjfc7o6kMjKXMyhnMEmXoyZBm-
