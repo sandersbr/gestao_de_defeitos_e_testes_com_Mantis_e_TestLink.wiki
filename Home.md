@@ -74,6 +74,16 @@ INSTALAÇÃO:
         Aguarde o processo de desempacotamento e instalação 
         E por fim pode deixar marcado o check box que contém o seguinte texto "start the Control Panel now" pois queremos que seja iniciado e aberto o painel de controle do XAMPP
 
+![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/d5f64f3d-77a2-4b58-8ada-ea8879ba7cc0)
+![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/aa9c4a2f-59ed-454e-8a72-f468fca5d72b)
+![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/6ddd67f0-c433-4818-9f15-f70d145b6261)
+![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/a8ba35bc-0f76-45a7-bb09-a195c6cb5129)
+![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/5a1959ea-8515-401b-9437-45b8f8f60e49)
+![image](https://github.com/s
+![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/c6a3e7d5-7dbc-4ba6-b548-fb25ba7d1970)
+andersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/d2fd3857-032f-4348-88f7-f76c24957e44)
+
+
       > Com o painel de controle do XAMPP aberto
         Clique no botão start do Apache, aguarde ficar verde
         Clique no botão start do MySQL, aguarde ficar verde
@@ -82,3 +92,6 @@ INSTALAÇÃO:
         Com o serviço do Apache iniciado, você abrir o seu navegador de internet, e no campo ca URL digitar localhost e confirmar com Enter
         Deverá ser exibida a página web "Welcome to XAMPP", confirmando que a instalação está correta e o serviço web operante.
         
+
+    • MANTIS
+      > sugestão de video (https://www.youtube.com/watch?v=usqMCk7GWiI)
