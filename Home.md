@@ -100,7 +100,7 @@ INSTALAÇÃO:
         Deverá ser exibida a página web "Welcome to XAMPP", confirmando que a instalação está correta e o serviço web operante.
         
 ![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/3e6bca84-1d02-4c6b-b306-02e4ced32396)
-![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/30772925-c62a-478f-99d4-7903406cd038)
+![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/d042925e-85fd-496d-84aa-859d2e08227b)
 
 
 
