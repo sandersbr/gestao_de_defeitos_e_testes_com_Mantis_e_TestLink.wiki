@@ -74,20 +74,20 @@ INSTALAÇÃO:
         Aguarde o processo de desempacotamento e instalação 
         E por fim pode deixar marcado o check box que contém o seguinte texto "start the Control Panel now" pois queremos que seja iniciado e aberto o painel de controle do XAMPP
 
-        ![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/d5f64f3d-77a2-4b58-8ada-ea8879ba7cc0)
-        ![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/aa9c4a2f-59ed-454e-8a72-f468fca5d72b)
-        ![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/6ddd67f0-c433-4818-9f15-f70d145b6261)
-        ![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/a8ba35bc-0f76-45a7-bb09-a195c6cb5129)
-        ![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/5a1959ea-8515-401b-9437-45b8f8f60e49)
-        ![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/64b8c151-f812-44da-a8b5-96910ff13f0f)
-        ![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/9dd19bf1-b313-4883-8f68-2a1a3efb654f)
-        ![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/28500939-34a1-4be2-9c01-b704e0658712)
-        ![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/e1a7b220-e88a-455b-ad4d-fc8f247c574c)
-        ![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/240a740d-7cc3-4c39-a66c-fdb46a18b46a)
-        ![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/7d8b73cd-9f6c-476a-9054-2f84f93b130b)
-        ![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/69137467-42e0-4e6e-bc8c-e3060c18bde0)
-        ![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/7cbb42d6-58a4-4380-911d-fa449bed888e)
-        ![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/3ecd8e8f-240e-4b9f-8dc7-e3c7d2bc46b7)
+![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/d5f64f3d-77a2-4b58-8ada-ea8879ba7cc0)
+![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/aa9c4a2f-59ed-454e-8a72-f468fca5d72b)
+![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/6ddd67f0-c433-4818-9f15-f70d145b6261)
+![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/a8ba35bc-0f76-45a7-bb09-a195c6cb5129)
+![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/5a1959ea-8515-401b-9437-45b8f8f60e49)
+![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/64b8c151-f812-44da-a8b5-96910ff13f0f)
+![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/9dd19bf1-b313-4883-8f68-2a1a3efb654f)
+![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/28500939-34a1-4be2-9c01-b704e0658712)
+![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/e1a7b220-e88a-455b-ad4d-fc8f247c574c)
+![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/240a740d-7cc3-4c39-a66c-fdb46a18b46a)
+![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/7d8b73cd-9f6c-476a-9054-2f84f93b130b)
+![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/69137467-42e0-4e6e-bc8c-e3060c18bde0)
+![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/7cbb42d6-58a4-4380-911d-fa449bed888e)
+![image](https://github.com/sandersbr/gestao_de_defeitos_e_testes_com_Mantis_e_TestLink/assets/8373893/3ecd8e8f-240e-4b9f-8dc7-e3c7d2bc46b7)
         
 
 
